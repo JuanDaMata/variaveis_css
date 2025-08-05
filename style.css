@@ -1,0 +1,103 @@
+@media (max-width: 600px) {
+    :root {
+        --tamanho_paragrafo: 25px;
+        --tamanho_titulo: 40px;
+        --texto_botao: 20px;
+        --cor_fonte: green;
+        --cor_titulo: pink;
+        --cor_botao: rgba(255, 220, 220, 0.5);
+        --cor_div: black;
+        --altura_botao: 40px;
+        --largura_botao: 80px;
+        --altura_caixa_texto: 65px;
+        --largura_caixa_texto: 500px;
+        --margem: 0px;
+        --espaço_esquerda: 12px;
+        --espaço_topo: 5px;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 768px) {
+    :root {
+        --tamanho_paragrafo: 21px;
+        --tamanho_titulo: 35px;
+        --texto_botao: 18px;
+        --cor_fonte: #9D4EDD;
+        --cor_titulo: #3C6EFA;
+        --cor_botao: #00F5FF;
+        --cor_div: #FF3CAC;
+        --altura_botao: 30px;
+        --largura_botao: 75px;
+        --altura_caixa_texto: 75px;
+        --largura_caixa_texto: 412px;
+        --margem: 0px;
+        --espaço_esquerda: 12px;
+        --espaço_topo: 5px;
+    }
+}
+
+@media (min-width: 769px) {
+    :root {
+        --tamanho_paragrafo: 19px;
+        --tamanho_titulo: 30px;
+        --texto_botao: 17px;
+        --cor_fonte: #5C4033;
+        --cor_titulo: #E6D5B8;
+        --cor_botao: #A3B18A;
+        --cor_div: #6B8F71;
+        --altura_botao: 25px;
+        --largura_botao: 70px;
+        --altura_caixa_texto: 80px;
+        --largura_caixa_texto: 376px;
+        --margem: 0px;
+        --espaço_esquerda: 12px;
+        --espaço_topo: 5px;
+    } 
+}
+
+body {
+    margin: var(--margem);
+}
+
+div {
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--cor_div);
+}
+
+h1 {
+    margin: var(--margem);
+    font-size: var(--tamanho_titulo);
+    color: var(--cor_titulo);
+    padding-top: var(--espaço_topo);
+    padding-left: var(--espaço_esquerda);
+}
+
+p {
+    font-size: var(--tamanho_paragrafo);
+    color: var(--cor_fonte);
+    padding-left: var(--espaço_esquerda);
+}
+
+form {
+    padding-left: var(--espaço_esquerda);
+}
+
+label {
+    font-size: var(--tamanho_paragrafo);
+    color: var(--cor_fonte);
+    padding-left: 5px;
+}
+
+textarea {
+    width: var(--largura_caixa_texto);
+    height: var(--altura_caixa_texto);
+}
+
+button {
+    background-color: var(--cor_botao);
+    color: var(--cor_fonte);
+    width: var(--largura_botao);
+    height: var(--altura_botao);
+    font-size: var(--texto_botao);
+}
